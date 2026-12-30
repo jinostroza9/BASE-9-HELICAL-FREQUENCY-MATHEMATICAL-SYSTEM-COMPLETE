@@ -1,0 +1,44 @@
+COPYRIGHT AND CODE INTEGRITY LICENSE
+Copyright © 2026 J. Inostroza P. — https://www.base9.cl
+All rights reserved.
+contact@base9.cl
+juan_inostroza@base9.cl
+
+0. Independence Statement:
+The Base-9 Helical Frequency Mathematical System does not compete with, invalidate, or replace the Euclidean system; they are autonomous and mutually independent systems.
+
+1. Reservation of Rights:
+This software, its Lean formalization modules, and associated documentation are the intellectual property of J. Inostroza P., protected under Chilean Copyright Law No. 17.336 and applicable international treaties. Commercialization, commercial redistribution, or modification without prior written authorization from the author is prohibited.
+
+2. Verification System Integrity and Strict Prohibition:
+Modifying any line or parameter triggers cascading failures and compromises the verification system. Accordingly, any manipulation, editing, patching, or alteration of Lean code included in this package or deposit is strictly prohibited.
+
+3. Scientific Review, Cloning, Archiving, and Attribution (Deposit Scope):
+Cloning, downloading, linking, building (e.g., via `lake build`), running local audits, and archiving this deposit—including local copies, forks, or releases—are permitted solely for reading, reproducible verification, preservation, or scientific review, provided that:
+  (a) This copyright notice and license remain intact in all copies or archives of the deposit.
+  (b) J. Inostroza P. (https://www.base9.cl) is visibly cited as author and primary source in any reference, report, replication, or documentary derivative.
+  (c) No Lean code is altered, nor is a modified copy presented as an official or verified version of the system.
+
+4. Canonical Self-Citation / Reference:
+For original authorship and version tracking (not an external peer-review endorsement):
+
+@misc{inostroza2026base9,
+  author       = {Inostroza P., J.},
+  title        = {Base-9 Helical Frequency Mathematical System (Lean 4 Formalization)},
+  year         = {2026},
+  howpublished = {Original autonomous formalization and GitHub deposit},
+  url          = {https://www.base9.cl},
+  note         = {Authored by the creator of the framework; unmodified verification deposit subject to LICENCE.txt}
+}
+
+5. Third-Party Dependencies and Framework Scope:
+This license governs only the original work of J. Inostroza P. and does not replace or alter the licenses, terms, or notices of external ecosystem components (such as Lean, Lake, elan, or Mathlib). Because the Base-9 helical frequency system is a broad and novel formal framework, automated verification of an unmodified deposit attests to internal consistency under its rules, not institutional endorsement or equivalence with pre-existing mathematical systems.
+
+6. Infringement, Termination, and Scope of "Deposit":
+The term "deposit" covers the original repository, releases, local copies, mirrors, and forks. Breach of integrity, attribution, or reservation-of-rights terms terminates the permissions granted under Section 3 as to the breaching party, without prejudice to civil, administrative, or criminal remedies under applicable law.
+
+7. Disclaimer of Warranty:
+This material is provided "as is", without warranty of any kind, express or implied. The author assumes no liability for failures, build errors, or interpretations resulting from unauthorized alterations, incompatible environments, or misuse.
+
+8. Governing Law and Jurisdiction:
+This license is governed by the laws of the Republic of Chile (in particular, Law No. 17.336). Any dispute arising from its interpretation or enforcement shall be submitted to the ordinary courts of justice of Chile, without prejudice to authorization requests sent to the contact addresses above.

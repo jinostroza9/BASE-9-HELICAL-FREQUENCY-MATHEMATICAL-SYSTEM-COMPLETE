@@ -1,0 +1,1 @@
+powershell -ExecutionPolicy Bypass -File .\verify_EN.ps1 -ExpectedAudit "audit_EN.txt"

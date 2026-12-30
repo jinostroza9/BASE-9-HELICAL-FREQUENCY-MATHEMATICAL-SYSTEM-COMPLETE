@@ -1,0 +1,11 @@
+﻿CanonBase9 EN Verification Report
+Timestamp: 2026-12-29 14:37:20 -04:00
+Toolchain: leanprover/lean4:v4.36.0
+Lean Version: Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Files scanned: 102
+Sorry occurrences in .lean: 0
+Expected audit file: audit_EN.txt (exists=False)
+Audit entries parsed: 0
+Axiom-free declarations: 0
+Forbidden axiom hits: 0
+
